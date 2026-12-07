@@ -207,13 +207,16 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;justify
       <div class="exp-period">07/2026 – 09/2026</div>
     </div>
     <ul class="exp-list">
-      <li><strong>Vibration and thermal monitoring:</strong> studied and simulated a real-time monitoring system for conveyor drive heads, using signal processing (<strong>FFT, RMS, Kurtosis</strong>) for early detection and diagnosis of mechanical anomalies.</li>
-      <li><strong>IoT supervision architecture:</strong> designed the full telemetry chain <em>sensors → MQTT → InfluxDB (time series) → Grafana</em>, with an interactive real-time dashboard for maintenance teams.</li>
-      <li><strong>Digitalization & improvement methods:</strong> developed a web application that centralizes data and automatically generates daily production reports, replacing manual report writing; carried out an <strong>ADMEC</strong> study and applied the <strong>DMAIC</strong> problem-solving method.</li>
+      <li><strong>Criticality analysis:</strong> multicriteria analysis (FMECA logic, 7 criteria) of the conveyors to identify priority equipment; <strong>DMAIC</strong> approach and Ishikawa diagram (6M).</li>
+      <li><strong>Sensors and IoT architecture:</strong> comparative study of an IEPE piezoelectric accelerometer and a PT100 probe (IP rating, bandwidth, cost); design of the <em>sensor → DAQ box → 4G gateway → server</em> chain, with <strong>MQTT</strong> and REST API.</li>
+      <li><strong>Signal processing:</strong> Python simulation of 5 scenarios (healthy, unbalance, misalignment, bearing fault, overheating); <strong>RMS, kurtosis, crest factor and FFT</strong> indicators; evaluation of <strong>Isolation Forest</strong> (unsupervised ML) for anomaly detection.</li>
+      <li><strong>Alerts and dashboard:</strong> 5-level alert grid inspired by ISO 10816-3; interactive dashboard (trends, spectrum, alarm log).</li>
+      <li><strong>Web application “Production &amp; Downtime” (personal initiative):</strong> full development (<strong>Flask, REST API, SQLite, JavaScript, Chart.js, openpyxl</strong>) replacing the manual consolidation of Excel workbooks; filterable dashboard, automatic generation of the daily production report (PDF/Excel export), authentication, roles (RBAC), audit log and HTTPS.</li>
+      <li><strong>Digital twin (contribution):</strong> participation in a team digital twin project for an industrial unit (web platform for supervision and maintenance, AAS model, OPC UA interface), outside my main assignment.</li>
     </ul>
     <div class="exp-tags">
-      <span class="tag tag-teal">Industrial IoT</span><span class="tag tag-teal">MQTT</span><span class="tag tag-teal">InfluxDB</span><span class="tag tag-teal">Grafana</span>
-      <span class="tag tag-amber">Signal Processing (FFT, RMS, Kurtosis)</span><span class="tag">Predictive Maintenance</span><span class="tag">ADMEC & DMAIC</span><span class="tag">Web Application</span>
+      <span class="tag tag-teal">Industrial IoT</span><span class="tag tag-teal">MQTT</span><span class="tag tag-teal">REST API</span><span class="tag tag-teal">Flask</span>
+      <span class="tag tag-amber">Signal Processing (FFT, RMS, Kurtosis)</span><span class="tag tag-amber">Isolation Forest</span><span class="tag">Predictive Maintenance</span><span class="tag">FMECA &amp; DMAIC</span><span class="tag">ISO 10816-3</span><span class="tag">Digital Twin (OPC UA)</span>
     </div>
   </div>
 </section>
@@ -305,9 +308,9 @@ const SKILLS = [
   ['💻','Programming & Systems','Object-oriented development, operating systems and protocols',['t|Python','t|Java','n|Object-Oriented Programming','n|Linux (Ubuntu, Raspberry Pi; files, users, memory, processes)','a|MQTT','n|REST API','n|SQL (basics)','n|Web application','n|Task automation']],
   ['⚡','Digital Design & Low Level','Hardware description and programming close to the silicon',['a|VHDL','a|Verilog','t|Assembly']],
   ['🏭','Industrial Automation','PLC programming and process control',['t|Programmable Logic Controllers (PLC)','a|TIA Portal','n|Ladder Language (LD)','n|GRAFCET']],
-  ['🌐','IoT, Networking & Supervision','Telemetry pipelines, monitoring and network protocols',['t|MQTT','t|InfluxDB','t|Grafana','n|TCP/IP','n|Ethernet','n|Wi-Fi','n|REST API','n|Supervision & monitoring']],
+  ['🌐','IoT, Networking & Supervision','Telemetry pipelines, monitoring and network protocols',['t|MQTT','t|InfluxDB','t|Node-RED','n|TCP/IP','n|Ethernet','n|Wi-Fi','n|REST API','n|Supervision & monitoring']],
   ['✅','Verification & Validation','Requirements-driven testing and fail-safe design',['t|Test planning','t|Benchmarking (accuracy & latency)','a|Anomaly diagnosis','a|Fail-safe design','n|Requirements-driven validation plans','n|Root cause analysis','n|DMAIC']],
-  ['📊','Data Processing & Analysis','Signal processing, image processing and machine learning',['t|Signal Processing (FFT, RMS, Kurtosis)','t|Image Processing','a|Machine Learning (MLP)']]
+  ['📊','Data Processing & Analysis','Signal processing, image processing and machine learning',['t|Signal Processing (FFT, RMS, Kurtosis)','t|Image Processing','a|Machine Learning (MLP, Isolation Forest)']]
 ];
 
 const PROJECTS = [
